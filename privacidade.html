@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade · Precisão Linear</title>
+<meta name="description" content="O que o aplicativo Precisão Linear faz com a localização, as fotos, a voz e os relatórios.">
+<script src="tema.js"></script>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body><main>
+<div class="topo">
+<nav aria-label="Páginas"><a href="index.html">Início</a><a href="privacidade.html">Privacidade</a></nav>
+<label>Tema <select id="tema"><option value="automatico">Automático</option><option value="claro">Claro</option><option value="escuro">Escuro</option></select></label>
+</div>
+<h1>Política de privacidade</h1>
+<p class="suave">Aplicativo Precisão Linear (app.precisaolinear), publicado por Drenk's Tavern (Bruno Frauches). Em vigor desde 30 de dezembro de 2026.</p>
+<div class="cartao">
+<p><strong>Em resumo:</strong> trajetos, fotos, descrições, dados da obra, logotipos e relatórios ficam só no seu celular. O app não tem conta, anúncios, rastreamento nem servidor próprio, e o desenvolvedor não recebe nenhum dado seu.</p>
+<p>Duas coisas usam a internet: o mapa, que vem do OpenStreetMap, e o ditado por voz, que é feito pelo serviço de voz do celular. Fora isso, só sai do celular o que você mesmo envia: o PDF, ou as fotos que copia para a galeria.</p>
+</div>
+
+<h2>O que o app usa e para quê</h2>
+<div class="tabela"><table>
+<thead><tr><th scope="col">Dado</th><th scope="col">Para quê</th><th scope="col">Onde fica</th></tr></thead>
+<tbody>
+<tr><td>Localização precisa</td><td>Medir a distância, desenhar o trajeto, marcar onde cada foto foi tirada e imprimir a data, a hora e a posição na faixa de cada foto do PDF</td><td>No celular</td></tr>
+<tr><td>Fotos da câmera</td><td>Registrar a vistoria</td><td>No celular, na área do app</td></tr>
+<tr><td>Nomes de órgão, empresas, contratos e pessoas que você informa na obra (dados de terceiros)</td><td>Montar o cabeçalho dos relatórios</td><td>No celular; saem só no PDF que você enviar</td></tr>
+<tr><td>Logotipos que você escolhe</td><td>Mostrar no cabeçalho do PDF</td><td>No celular, na área do app; o app guarda uma cópia reduzida, sem dados ocultos da imagem (EXIF)</td></tr>
+<tr><td>Arquivo de PDF que você escolhe em Conferir PDF</td><td>Ver se ele é igual a um PDF gerado neste celular</td><td>Lido só para calcular a impressão digital; o app não copia nem guarda o arquivo</td></tr>
+<tr><td>Microfone</td><td>Transformar a fala na descrição da foto, só quando você toca em Falar</td><td>O app não grava áudio; guarda só o texto</td></tr>
+<tr><td>Nomes, quilômetros, estacas e descrições que você digita</td><td>Identificar as medições e montar o relatório</td><td>No celular</td></tr>
+</tbody></table></div>
+
+<h2>Localização</h2>
+<p>O app lê a localização em dois momentos: com a tela de medir aberta, para mostrar onde você está e esperar o sinal firmar, e durante uma medição, do toque em Início até o toque em Fim.</p>
+<p>Durante a medição, a leitura continua com a tela apagada ou com outro app na frente. Enquanto isso acontece, uma notificação fica visível, e por ela você pausa ou encerra. O app nunca lê a localização sem que você tenha começado uma medição ou esteja com ele aberto.</p>
+<p>A posição é calculada pelos serviços de localização do Android e do Google, conforme as configurações do seu celular.</p>
+
+<h2>O que sai do celular</h2>
+<h3>Mapa</h3>
+<p>Para mostrar o mapa, na tela e no PDF, o app baixa imagens dos servidores do OpenStreetMap. Como em qualquer acesso à internet, esses servidores veem o endereço IP, o nome e a versão do app e quais pedaços do mapa foram pedidos. Isso indica a região onde você está ou o trajeto que está vendo. O app não envia suas coordenadas, nomes, fotos nem distâncias. Veja a <a href="https://osmfoundation.org/wiki/Privacy_Policy">política da OpenStreetMap Foundation</a>.</p>
+<h3>Voz</h3>
+<p>Antes do primeiro uso, o app avisa e pede seu aceite. A fala é tratada pelo serviço de voz instalado no celular, que pode enviá-la pela internet à empresa que o fornece, como o Google, conforme a política dela. Se preferir, digite a descrição.</p>
+<h3>O que você decide enviar</h3>
+<p>O relatório em PDF e as fotos copiadas para a galeria só saem do app quando você toca para salvar, compartilhar ou copiar. O PDF leva o trajeto e as fotos, com a data, a hora e a posição (latitude e longitude) gravadas em cada uma; o cabeçalho com os dados da obra e os logotipos; e o nome de quem vistoriou, se informado. Nomes de empresas, órgãos e pessoas são dados de terceiros: você os informa, eles ficam no seu celular e saem só no PDF que você enviar. Confira para quem vai enviar.</p>
+
+<h2>Com quem os dados são compartilhados</h2>
+<p>O desenvolvedor não vende nem repassa dados. Fora o mapa, a voz e o que você mesmo envia, nada sai do celular.</p>
+
+<h2>Por quanto tempo e como apagar</h2>
+<ul>
+<li>Os dados ficam no celular até você apagar.</li>
+<li>Para apagar uma medição, abra o Histórico, deslize a medição para a esquerda e confirme. Somem com ela o trajeto, as fotos, a vistoria (código e comentários), os dados da obra que ela usou e os PDFs temporários dela.</li>
+<li>Para apagar os dados de uma obra, exclua o grupo dela. As vistorias já feitas mantêm os próprios dados. Os PDFs temporários também saem ao excluir o grupo.</li>
+<li>Os logotipos que nenhuma obra ou vistoria usa são removidos quando o app é iniciado de novo.</li>
+<li>Para apagar tudo, desinstale o app ou limpe os dados dele nas configurações do Android.</li>
+<li>PDFs salvos e fotos copiadas para a galeria ficam fora do app: apague-os onde estiverem.</li>
+<li>O app guarda, para a conferência, um registro de cada PDF gerado: a impressão digital (SHA-256), o tamanho, a data e o número da medição ou da obra de origem. O registro não tem nome, trajeto nem foto, e fica mesmo depois de apagar a medição. Desinstalar o app apaga os registros.</li>
+<li>O app não faz cópia de segurança. Se você perder o celular, os dados se perdem.</li>
+</ul>
+
+<h2>Segurança</h2>
+<p>Os dados ficam na área privada do app, que outros aplicativos não acessam. A comunicação com o servidor do mapa é criptografada (HTTPS).</p>
+<p>O PDF abre e imprime sem senha. A proteção dificulta alterar e copiar, mas alguns programas a ignoram, e ela não impede foto da tela nem leitura por IA. A proteção só vale em programa que a respeita. Para saber se um arquivo foi mudado, use Conferir PDF neste celular (menu ⋮ da tela de medir). Só confere no celular que gerou o PDF. Desinstalar o app apaga os registros. Não vale para papel, foto ou digitalização.</p>
+
+<h2>Suas permissões</h2>
+<p>Você pode negar ou retirar a câmera, o microfone e as notificações nas configurações do Android e continuar medindo. Sem a localização precisa, o app não consegue medir.</p>
+
+<h2>Crianças</h2>
+<p>O app é uma ferramenta de trabalho e não é dirigido a crianças.</p>
+
+<h2>Seus direitos e contato</h2>
+<p>A Lei Geral de Proteção de Dados (LGPD) garante a você acesso, correção e exclusão dos seus dados. Como eles ficam só no seu celular, você faz isso no próprio app. Para dúvidas, escreva para o e-mail de contato do desenvolvedor, na página do Precisão Linear na Google Play.</p>
+<p>Se esta política mudar, a nova versão sai nesta página, com a data atualizada.</p>
+</main></body></html>

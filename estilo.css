@@ -1,0 +1,22 @@
+/* As cores vivem só aqui, por nome. O tema vem do sistema ou do seletor (tema.js). */
+:root{--fundo:#ffffff;--cartao:#eef2f7;--texto:#0f1417;--suave:#434a52;--destaque:#00539b;--borda:#6b7580;color-scheme:light}
+:root[data-tema=escuro]{--fundo:#0f1417;--cartao:#1d252b;--texto:#eef2f7;--suave:#b9c2cb;--destaque:#a2c9ff;--borda:#8b959f;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-tema=claro]){--fundo:#0f1417;--cartao:#1d252b;--texto:#eef2f7;--suave:#b9c2cb;--destaque:#a2c9ff;--borda:#8b959f;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:1.0625rem/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:44rem;margin:0 auto;padding:1.5rem 1rem 4rem}
+h1{font-size:1.9rem;line-height:1.2;margin:1rem 0 .25rem}
+h2{font-size:1.25rem;margin:2.25rem 0 .5rem}
+a{color:var(--destaque)}
+.suave{color:var(--suave);font-size:.95rem}
+.cartao{background:var(--cartao);border-radius:.75rem;padding:1rem 1.25rem;margin:1.25rem 0}
+.cartao>:first-child{margin-top:0}.cartao>:last-child{margin-bottom:0}
+.topo{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:center;justify-content:space-between}
+nav{display:flex;gap:1.25rem}
+nav a{min-height:2.75rem;display:inline-flex;align-items:center}
+select{font:inherit;min-height:2.75rem;padding:0 .75rem;color:var(--texto);background:var(--fundo);border:1px solid var(--borda);border-radius:.5rem}
+:focus-visible{outline:3px solid var(--destaque);outline-offset:2px}
+.tabela{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;vertical-align:top;padding:.6rem .5rem;border-bottom:1px solid var(--borda)}
+footer{margin-top:3rem}
